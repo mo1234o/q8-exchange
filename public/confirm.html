@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q8 Usdt Exchange - التأكيد</title>
+  <meta name="description" content="تأكيد عملية التبديل">
+  <meta name="keywords" content="تأكيد, دفع, Q8 Exchange">
+  <link rel="canonical" href="/confirm.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Q8 Exchange - تأكيد الدفع">
+  <meta property="og:description" content="أرسل العملة إلى العنوان الظاهر وأكمل العملية بأمان.">
+  <meta property="og:url" content="/confirm.html">
+  <meta property="og:image" content="/assets/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Q8 Exchange - تأكيد الدفع">
+  <meta name="twitter:description" content="أرسل العملة إلى العنوان الظاهر وأكمل العملية بأمان.">
+  <meta name="twitter:image" content="/assets/og-default.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    body { font-family: 'Cairo', system-ui, -apple-system, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px 0; }
+    .exchange-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); overflow: hidden; }
+    .exchange-header { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 30px; text-align: center; }
+    .exchange-body { padding: 30px; }
+    .qr-container { text-align: center; padding: 10px; }
+    .qr-code { background: white; padding: 20px; border-radius: 15px; display: inline-block; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    .wallet-address { background: #f8f9fa; border: 2px solid #e9ecef; border-radius: 10px; padding: 15px; font-family: monospace; word-break: break-all; margin: 20px 0; }
+    .copy-btn { background: #28a745; color: white; border: none; border-radius: 8px; padding: 8px 15px; margin-right: 10px; }
+    .step-indicator { display: flex; justify-content: center; margin-bottom: 30px; }
+    .step { width: 40px; height: 40px; border-radius: 50%; background: #e9ecef; color: #6c757d; display: flex; align-items: center; justify-content: center; margin: 0 10px; font-weight: 700; }
+    .step.completed { background: #28a745; color: #fff; }
+    .step.active { background: #4facfe; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="exchange-container">
+      <div class="exchange-header">
+        <h1 class="mb-0">Q8 Usdt Exchange</h1>
+        <p class="mb-0">تبديل العملات الرقمية بأمان</p>
+      </div>
+      <div class="exchange-body">
+        <div class="step-indicator">
+          <div class="step completed">1</div>
+          <div class="step completed">2</div>
+          <div class="step active">3</div>
+        </div>
+
+        <div class="qr-container">
+          <h4 class="fw-bold mb-3">إرسال الدفعة</h4>
+          <div class="alert alert-success"><i class="fas fa-clock me-2"></i> <span id="countdown">59:54</span> الوقت المتبقي</div>
+          <div class="qr-code">
+            <div style="width: 200px; height: 200px; background: #f0f0f0; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+              <i class="fas fa-qrcode" style="font-size: 100px; color: #ccc;"></i>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3" style="width: 40px; height: 40px; background: #4facfe; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                <span style="color: white; font-weight: bold;">₮</span>
+              </div>
+              <div>
+                <strong id="sendInstruction">أرسل USDT فقط على شبكة ETH إلى هذا العنوان</strong>
+              </div>
+            </div>
+
+            <div class="wallet-address">
+              <div class="d-flex justify-content-between align-items-center">
+                <span id="addressLabel">عنوان الشبكة</span>
+                <button class="copy-btn" id="copyAddressBtn"><i class="fas fa-copy"></i></button>
+              </div>
+              <div class="mt-2" id="walletAddress">-</div>
+            </div>
+
+            <div class="summary-box">
+              <div class="summary-row d-flex justify-content-between">
+                <span>المبلغ الإجمالي</span>
+                <span><strong id="amountToSend">-</strong></span>
+              </div>
+              <div class="d-flex justify-content-end mt-2">
+                <button class="copy-btn me-2" id="copyAmountBtn"><i class="fas fa-copy"></i></button>
+                <span class="badge bg-warning" id="walletHint">MetaMask</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links text-center mt-3">
+          <a href="https://wa.me/96512345678" class="whatsapp" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://t.me/q8usdtexchange" class="telegram" title="تليجرام"><i class="fab fa-telegram-plane"></i></a>
+          <a href="#" class="support" title="الدعم الفني"><i class="fas fa-headset"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q8 Usdt Exchange - تبديل العملات الرقمية</title>
+  <meta name="description" content="أفضل منصة لتبديل العملات الرقمية بأسعار تنافسية وأمان عالي">
+  <meta name="keywords" content="USDT,BTC,ETH,KWD,Exchange,تحويل عملات,تبديل العملات الرقمية,كويت">
+  <link rel="canonical" href="/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Q8 Exchange - تبديل العملات الرقمية">
+  <meta property="og:description" content="حاسبة لحظية لأسعار العملات مع خطوات دفع سهلة وآمنة.">
+  <meta property="og:url" content="/">
+  <meta property="og:image" content="/assets/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Q8 Exchange - تبديل العملات الرقمية">
+  <meta name="twitter:description" content="حاسبة لحظية لأسعار العملات مع خطوات دفع سهلة وآمنة.">
+  <meta name="twitter:image" content="/assets/og-default.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    body { font-family: 'Cairo', system-ui, -apple-system, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px 0; }
+    .exchange-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); overflow: hidden; }
+    .exchange-header { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 30px; text-align: center; }
+    .exchange-body { padding: 30px; }
+    .currency-input { background: #f8f9fa; border: 2px solid #e9ecef; border-radius: 15px; padding: 20px; margin-bottom: 20px; transition: all 0.3s ease; }
+    .currency-input:hover { border-color: #4facfe; box-shadow: 0 5px 15px rgba(79,172,254,0.1); }
+    .currency-select { background: white; border: 1px solid #dee2e6; border-radius: 10px; padding: 10px 15px; font-weight: 600; }
+    .amount-input { border: none; background: transparent; font-size: 24px; font-weight: 700; color: #2c3e50; width: 100%; }
+    .amount-input:focus { outline: none; box-shadow: none; }
+    .exchange-arrow { text-align: center; margin: 20px 0; }
+    .arrow-btn { background: #4facfe; color: white; border: none; border-radius: 50%; width: 50px; height: 50px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s ease; }
+    .arrow-btn:hover { background: #2980b9; transform: rotate(180deg); }
+    .summary-box { background: #f8f9fa; border-radius: 15px; padding: 20px; margin: 20px 0; }
+    .summary-row { display: flex; justify-content: space-between; margin-bottom: 10px; padding: 5px 0; }
+    .summary-row.total { border-top: 2px solid #dee2e6; padding-top: 15px; margin-top: 15px; font-weight: 700; font-size: 18px; }
+    .continue-btn { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border: none; border-radius: 15px; padding: 15px 30px; color: white; font-weight: 700; font-size: 18px; width: 100%; transition: all 0.3s ease; }
+    .continue-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(79,172,254,0.3); }
+    .step-indicator { display: flex; justify-content: center; margin-bottom: 30px; }
+    .step { width: 40px; height: 40px; border-radius: 50%; background: #e9ecef; color: #6c757d; display: flex; align-items: center; justify-content: center; margin: 0 10px; font-weight: 700; }
+    .step.active { background: #4facfe; color: white; }
+    .social-links { text-align: center; margin-top: 30px; }
+    .social-links a { display: inline-block; margin: 0 10px; padding: 10px; background: #25d366; color: white; border-radius: 50%; text-decoration: none; transition: all 0.3s ease; }
+    .social-links a.telegram { background: #0088cc; }
+    .social-links a.support { background: #6c757d; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="exchange-container">
+      <div class="exchange-header">
+        <h1 class="mb-0">Q8 Usdt Exchange</h1>
+        <p class="mb-0">تبديل العملات الرقمية بأمان</p>
+      </div>
+      <div class="exchange-body">
+        <div class="step-indicator">
+          <div class="step active">1</div>
+          <div class="step">2</div>
+          <div class="step">3</div>
+        </div>
+
+        <form id="exchangeForm">
+          <div class="currency-input">
+            <label class="form-label fw-bold">أرسل (You send)</label>
+            <div class="row align-items-center">
+              <div class="col-8">
+                <input type="number" class="amount-input" id="sendAmount" placeholder="0.00" step="0.00000001" min="0" required>
+              </div>
+              <div class="col-4">
+                <select class="form-select currency-select" id="fromCurrency">
+                  <option value="USDT" selected>USDT</option>
+                  <option value="BTC">BTC</option>
+                  <option value="ETH">ETH</option>
+                  <option value="KWD">KWD</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="exchange-arrow">
+            <button type="button" class="arrow-btn" id="swapBtn"><i class="fas fa-exchange-alt"></i></button>
+          </div>
+
+          <div class="currency-input">
+            <label class="form-label fw-bold">استلم (You get)</label>
+            <div class="row align-items-center">
+              <div class="col-8">
+                <input type="number" class="amount-input" id="receiveAmount" placeholder="0.00" step="0.00000001" min="0" readonly>
+              </div>
+              <div class="col-4">
+                <select class="form-select currency-select" id="toCurrency">
+                  <option value="USDT">USDT</option>
+                  <option value="BTC">BTC</option>
+                  <option value="ETH">ETH</option>
+                  <option value="KWD" selected>KWD</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-box" id="summaryBox" style="display:none;">
+            <h5 class="fw-bold mb-3">ملخص العملية</h5>
+            <div class="summary-row">
+              <span>المبلغ المرسل:</span>
+              <span id="summaryAmount">0 USDT</span>
+            </div>
+            <div class="summary-row">
+              <span>سعر الصرف:</span>
+              <span id="summaryRate">-</span>
+            </div>
+            <div class="summary-row">
+              <span>رسوم الشبكة:</span>
+              <span id="summaryNetworkFee">-</span>
+            </div>
+            <div class="summary-row">
+              <span>رسوم المعالجة:</span>
+              <span id="summaryProcessingFee">-</span>
+            </div>
+            <div class="summary-row total">
+              <span>المبلغ المستلم:</span>
+              <span id="summaryTotal">-</span>
+            </div>
+            <div class="text-center mt-3">
+              <small class="text-muted"><i class="fas fa-clock"></i> تحديث الأسعار كل 2 ثانية</small>
+            </div>
+          </div>
+
+          <input type="hidden" id="currentRate">
+          <button type="submit" class="continue-btn" id="continueBtn">متابعة <i class="fas fa-arrow-left ms-2"></i></button>
+        </form>
+
+        <div class="social-links">
+          <a href="https://wa.me/96512345678" class="whatsapp" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://t.me/q8usdtexchange" class="telegram" title="تليجرام"><i class="fab fa-telegram-plane"></i></a>
+          <a href="#" class="support" title="الدعم الفني"><i class="fas fa-headset"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/script.js"></script>
+</body>
+</html>

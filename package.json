@@ -1,0 +1,28 @@
+{
+  "name": "q8-exchange",
+  "version": "1.0.0",
+  "description": "Q8 USDT Exchange - Full stack app (Express + Vanilla JS)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "deploy:sftp": "node deploy.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.4",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "express-session": "^1.17.3",
+    "helmet": "^7.1.0",
+    "joi": "^17.13.3",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "qrcode": "^1.5.3",
+    "ssh2-sftp-client": "^10.0.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: q8-exchange
+    env: docker
+    plan: starter
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: ADMIN_USER
+        sync: false
+      - key: ADMIN_PASS
+        sync: false
+      - key: SESSION_SECRET
+        sync: false
+      - key: ALLOWED_ORIGIN
+        sync: false
+    disk:
+      name: uploads
+      mountPath: /opt/app/uploads
+      sizeGB: 1
